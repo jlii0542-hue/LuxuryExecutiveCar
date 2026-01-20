@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assignment 3</title>
+
+  <!-- Link to your CSS file -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+<!-- ============================================ -->
+<!--                 Navigation                   -->
+<!-- ============================================ -->
+
+<header id="cs-navigation">
+    <div class="cs-container">
+        <!--Nav Logo-->
+       <a href="#hero-1619" class="cs-logo" aria-label="back to home">
+             <img src="images/logo.png" alt="Luxury Executive Ride logo" decoding="async">
+        </a>
+
+        <!--Navigation List-->
+        <nav class="cs-nav" role="navigation">
+            <!--Mobile Nav Toggle-->
+            <button class="cs-toggle" aria-label="mobile menu toggle">
+                <div class="cs-box" aria-hidden="true">
+                    <span class="cs-line cs-line1" aria-hidden="true"></span>
+                    <span class="cs-line cs-line2" aria-hidden="true"></span>
+                    <span class="cs-line cs-line3" aria-hidden="true"></span>
+                </div>
+            </button>
+            <div class="cs-ul-wrapper">
+                <ul id="cs-expanded" class="cs-ul" aria-expanded="false">
+
+                    <!-- Page 1 -->
+                    <li class="cs-li">
+                        <a href="#hero-1619" class="cs-li-link cs-active">
+                            Home
+                        </a>
+                    </li>
+
+                    <!-- Page 2 -->
+                    <li class="cs-li">
+                        <a href="#services-2051" class="cs-li-link">
+                            About
+                        </a>
+                    </li>
+
+                    <!-- Page 3 -->
+                    <li class="cs-li">
+                        <a href="#why-choose-289" class="cs-li-link">
+                            Services
+                        </a>
+                    </li>
+
+                    <!-- Page 4 -->
+                    <li class="cs-li">
+                        <a href="#faq-1741" class="cs-li-link">
+                            FAQ
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </nav>
+
+        <a href="#faq-1741" class="cs-button-solid cs-nav-button">Contact Us</a>
+
+    </div>
+</header>
+
+
+  <!-- ============================================ -->
+  <!--                    Hero                      -->
+  <!-- ============================================ -->
+
+  <!--  Page 1 id -->
+  <section id="hero-1619">
+      <div class="cs-container">
+          <div class="cs-content">
+              <span class="cs-topper">
+                  <svg class="cs-chevron" width="49" height="15" viewBox="0 0 49 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g opacity="0.7">
+                      <path d="M0.621948 7.49889L6.40262 15L10.343 15L4.56231 7.49889L10.343 -4.2492e-07L6.40262 -2.52681e-07L0.621948 7.49889Z" fill="var(--chevronColor)"/>
+                      <path d="M7.62195 7.49889L13.4026 15L17.343 15L11.5623 7.49889L17.343 -4.2492e-07L13.4026 -2.52681e-07L7.62195 7.49889Z" fill="var(--chevronColor)"/>
+                      <path d="M14.7789 7.49889L20.5596 15L24.5 15L18.7193 7.49889L24.5 -4.2492e-07L20.5596 -2.52681e-07L14.7789 7.49889Z" fill="var(--chevronColor)"/>
+                      <path d="M22.7789 7.49889L28.5596 15L32.5 15L26.7193 7.49889L32.5 -4.2492e-07L28.5596 -2.52681e-07L22.7789 7.49889Z" fill="var(--chevronColor)"/>
+                      <path d="M30.7789 7.49889L36.5596 15L40.5 15L34.7193 7.49889L40.5 -4.2492e-07L36.5596 -2.52681e-07L30.7789 7.49889Z" fill="var(--chevronColor)"/>
+                      <path d="M38.7789 7.49889L44.5596 15L48.5 15L42.7193 7.49889L48.5 -4.2492e-07L44.5596 -2.52681e-07L38.7789 7.49889Z" fill="var(--chevronColor)"/>
+                      </g>
+                  </svg>
+                 LUXURY CHAUFFEUR SERVICE IN MELBOURNE
+                  <svg class="cs-chevron" width="49" height="15" viewBox="0 0 49 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g opacity="0.7">
+                      <path d="M48.3781 7.49889L42.5974 15L38.657 15L44.4377 7.49889L38.657 -4.2492e-07L42.5974 -2.52681e-07L48.3781 7.49889Z" fill="var(--chevronColor)"/>
+                      <path d="M41.3781 7.49889L35.5974 15L31.657 15L37.4377 7.49889L31.657 -4.2492e-07L35.5974 -2.52681e-07L41.3781 7.49889Z" fill="var(--chevronColor)"/>
+                      <path d="M34.2211 7.49889L28.4404 15L24.5 15L30.2807 7.49889L24.5 -4.2492e-07L28.4404 -2.52681e-07L34.2211 7.49889Z" fill="var(--chevronColor)"/>
+                      <path d="M26.2211 7.49889L20.4404 15L16.5 15L22.2807 7.49889L16.5 -4.2492e-07L20.4404 -2.52681e-07L26.2211 7.49889Z" fill="var(--chevronColor)"/>
+                      <path d="M18.2211 7.49889L12.4404 15L8.50004 15L14.2807 7.49889L8.50004 -4.2492e-07L12.4404 -2.52681e-07L18.2211 7.49889Z" fill="var(--chevronColor)"/>
+                      <path d="M10.2211 7.49889L4.4404 15L0.500041 15L6.28071 7.49889L0.500042 -4.2492e-07L4.4404 -2.52681e-07L10.2211 7.49889Z" fill="var(--chevronColor)"/>
+                      </g>
+                  </svg>
+              </span>
+              <h1 class="cs-title">Arrive in Style with Melbourne's Premium Chauffeur Service</h1>
+             <a href="#" class="cs-button-solid is-disabled">Start Your Ride</a>
+
+          </div>
+
+                            <ul class="cs-card-group">
+                    <li class="cs-item">
+                        <img class="cs-icon" loading="lazy" decoding="async"
+                            src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Icons/check-circle.svg"
+                            alt="icon" width="48" height="48">
+                        <h3 class="cs-h3">Premium Airport Pickup</h3>
+                        <p class="cs-item-text">
+                        Start your Melbourne holiday the moment you land.
+                        </p>
+                    </li>
+
+                    <li class="cs-item">
+                        <img class="cs-icon" loading="lazy" decoding="async"
+                            src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Icons/speedometer.svg"
+                            alt="icon" width="48" height="48">
+                        <h3 class="cs-h3">Luxury Fare Prices</h3>
+                        <p class="cs-item-text">
+                        Reserve your service today and enjoy unparalleled luxury chauffeur services.
+                        </p>
+                    </li>
+
+                    <li class="cs-item">
+                        <img class="cs-icon" loading="lazy" decoding="async"
+                            src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Icons/Like.svg"
+                            alt="icon" width="48" height="48">
+                        <h3 class="cs-h3">Our High End Fleet</h3>
+                        <p class="cs-item-text">
+                        Top-notch luxury transportation for all your special occasions.
+                        </p>
+                    </li>
+                    </ul>
+                </div>
+
+                <picture class="cs-background">
+            <source media="(max-width: 600px)" srcset="images/hero-bg.jpg">
+            <source media="(min-width: 601px)" srcset="images/hero-bg.jpg">
+            <img
+                src="images/hero-bg.jpg"
+                alt="Luxury executive vehicle background"
+                aria-hidden="true"
+                decoding="async"
+            >
+            </picture>
+
+  </section>
+
+  <!-- ============================================ -->
+  <!--             Services + Stats                -->
+  <!-- ============================================ -->
+
+  <!--  Page 2 id -->
+  <section id="services-2051">
+      <div class="cs-container">
+          <div class="cs-wrapper">
+              <div class="cs-content">
+                  <span class="cs-topper">About Us</span>
+                  <h2 class="cs-title">Redefining Luxury Chauffeur Services in Melbourne</h2>
+                  <p class="cs-text">
+                      Luxury Executive Ride is a premium chauffeur service based in Melbourne, dedicated to delivering refined, reliable, and discreet transportation experiences. 
+                      We combine professionalism, attention to detail, and luxury vehicles to ensure every journey meets the highest standards.
+                  </p>
+                  
+                 <a href="#" class="cs-button-solid is-disabled">Get Started</a>
+
+
+              </div>
+
+              <div class="cs-picture-group">
+                <picture class="cs-picture">
+                    <source media="(max-width: 600px)" srcset="images/aboutus-bg.jpg">
+                    <source media="(min-width: 601px)" srcset="images/aboutus-bg.jpg">
+                    <img
+                        loading="lazy"
+                        decoding="async"
+                        src="images/aboutus-bg.jpg"
+                        alt="Luxury executive vehicle"
+                        width="328"
+                        height="520">
+                 </picture>
+
+
+                  
+              </div>
+          </div>
+
+
+
+          <ul class="cs-card-group">
+              <li class="cs-item">
+                  <div class="cs-flex">
+                      <h3 class="cs-h3">Our Commitment</h3>
+                      <p class="cs-item-text">
+                          At Luxury Executive Ride, we are committed to provide our customers with the highest level of service and ensuring their complete satisfaction.
+                      </p>
+                      <a href="" class="cs-link">Learn More</a>
+                  </div>
+                  <picture class="cs-item-picture">
+                    <img
+                        loading="lazy"
+                        decoding="async"
+                        src="images/aboutus-card1.jpg"
+                        alt="Luxury Chauffeur Service"
+                    >
+                </picture>
+
+              </li>
+
+               <li class="cs-item">
+                  <div class="cs-flex">
+                      <h3 class="cs-h3">Our Experience</h3>
+                      <p class="cs-item-text">
+                          Within over 15 years of experience in the limousine industry, Luxury Exclusive Ride have built a reputation for excellence and reliability.
+                      </p>
+                      <a href="" class="cs-link">Learn More</a>
+                  </div>
+                  <picture class="cs-item-picture">
+                        <img
+                            loading="lazy"
+                            decoding="async"
+                            src="images/aboutus-card2.jpg"
+                            alt="Corporate Chauffeur"
+                        >
+                    </picture>
+
+              </li>
+
+               <li class="cs-item">
+                  <div class="cs-flex">
+                      <h3 class="cs-h3">Corporate Services</h3>
+                      <p class="cs-item-text">
+                          We specialise in corporate limousines services that is designed to enhance your corporate travel experience, ensuring you arrive at your destination on time.
+
+                      </p>
+                      <a href="" class="cs-link">Learn More</a>
+                  </div>
+                 <picture class="cs-item-picture">
+                    <img
+                        loading="lazy"
+                        decoding="async"
+                        src="images/aboutus-card3.jpg"
+                        alt="Airport Transfer"
+                    >
+                </picture>
+
+              </li>
+
+
+              <li class="cs-item">
+                  <div class="cs-flex">
+                      <h3 class="cs-h3">Our Team</h3>
+                      <p class="cs-item-text">
+                          Our team of dedicated professionals are passionate about providing exceptional service to our customers, ensuring your experience is nothing short of extraordinary.
+
+                      </p>
+                      <a href="" class="cs-link">Learn More</a>
+                  </div>
+                  <picture class="cs-item-picture">
+                        <img
+                            loading="lazy"
+                            decoding="async"
+                            src="images/aboutus-card4.jpg"
+                            alt="Luxury Fleet"
+                        >
+                    </picture>
+
+              </li>
+          </ul>
+      </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!--                 Why Choose                   -->
+  <!-- ============================================ -->
+
+  <!--  Page 3 id  -->
+  <section id="why-choose-289">
+    <div class="cs-container">
+        <div class="cs-content">
+            <div class="cs-flex">
+                <span class="cs-topper">OUR SERVICE PHILOSOPHY</span>
+                <h2 class="cs-title">Why Melbourne Clients Trust Our Chauffeur Services</h2>
+            </div>
+            <p class="cs-text">
+                Our focus is on reliability, discretion, and comfort — ensuring every journey is smooth, punctual, and professionally delivered by experienced chauffeurs using high-end vehicles.
+        </div>
+        <ul class="cs-card-group">
+            <li class="cs-item">
+                <img class="cs-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.digitaloceanspaces.com/Why-Choose/award.svg" alt="icon" width="48" height="48">
+                <h3 class="cs-h3">Punctual & Reliable Pickups</h3>
+                <p class="cs-item-text">
+                   We monitor traffic and flight schedules in real time to ensure on-time pickups, whether for airport transfers or important business appointments.
+                </p>
+            </li>
+            <li class="cs-item">
+                <img class="cs-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.digitaloceanspaces.com/Why-Choose/sheild-black.svg" alt="icon" width="40" height="48">
+                <h3 class="cs-h3">Professional & Discreet Service</h3>
+                <p class="cs-item-text">
+                    Our chauffeurs are trained professionals who prioritise discretion, privacy, and personalised service for corporate and private clients.
+                </p>
+            </li>
+            <li class="cs-item">
+                <img class="cs-icon" aria-hidden="true" loading="lazy" decoding="async" src="https://csimg.nyc3.digitaloceanspaces.com/Why-Choose/call.svg" alt="icon" width="48" height="48">
+                <h3 class="cs-h3">24/7 Customer Support</h3>
+                <p class="cs-item-text">
+                    Our support team is available around the clock to assist with bookings, changes, and special requests, ensuring a seamless travel experience.
+                </p>
+            </li>
+        </ul>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!--                    FAQ                       -->
+  <!-- ============================================ -->
+
+  <!-- Page 4 id  -->
+  <section id="faq-1741">
+    <div class="cs-container">
+        <div class="cs-content">
+            <span class="cs-topper">Frequently Asked Questions</span>
+            <h2 class="cs-title">Everything you need to know about our chauffeur services</h2>
+           <a href="#" class="cs-button-solid is-disabled">
+                Ask Another Questions
+            </a>
+
+        </div>
+        <div class="cs-flex-group">
+            <ul class="cs-faq-group">
+                <li class="cs-faq-item active">
+                    <button class="cs-button">
+                        <span class="cs-button-text">
+                            How do I book a chauffeur service?
+                        </span>
+                    </button>
+                    <p class="cs-item-text">
+                        You can book our chauffeur services by contacting us via phone or email. Our team will assist you with availability and booking details.
+                </li>
+                <li class="cs-faq-item">
+                    <button class="cs-button">
+                        <span class="cs-button-text">
+                            What types of services do you offer?
+                        </span>
+                    </button>
+                    <p class="cs-item-text">
+                        We offer airport transfers, corporate travel, private events, and executive chauffeur services across Melbourne.
+                    </p>
+                </li>
+                <li class="cs-faq-item">
+                    <button class="cs-button">
+                        <span class="cs-button-text">
+                            Can I request a specific vehicle?
+                        </span>
+                    </button>
+                    <p class="cs-item-text">
+                       Yes, you may request a specific vehicle from our fleet, subject to availability.
+                    </p>
+                </li>
+                
+                <li class="cs-faq-item">
+                    <button class="cs-button">
+                        <span class="cs-button-text">
+                            How can I contact customer support?
+                        </span>
+                    </button>
+                    <p class="cs-item-text">
+                        M: +61 123 666 777
+                        E: info@lexmelbourne.com.au
+                        Address: 4 Gautam Grove, Harkness VIC 3337, Australia
+
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="cs-gallery">
+        <picture class="cs-picture">
+            <source media="(max-width: 600px)" srcset="images/faq-q1.png">
+            <source media="(min-width: 601px)" srcset="images/faq-q1.png">
+            <img
+                loading="lazy"
+                decoding="async"
+                src="images/faq-q1.png"
+                alt="Luxury chauffeur vehicle interior"
+                width="272"
+                height="320"
+                />
+        </picture>
+
+        <picture class="cs-picture">
+            <source media="(max-width: 600px)" srcset="images/faq-q2.png">
+            <source media="(min-width: 601px)" srcset="images/faq-q2.png">
+            <img
+                loading="lazy"
+                decoding="async"
+                src="images/faq-q2.png"
+                alt="Premium chauffeur service vehicle"
+                width="272"
+                height="320"
+            />
+        </picture>
+
+       <picture class="cs-picture">
+            <source media="(max-width: 600px)" srcset="images/faq-q3.png">
+            <source media="(min-width: 601px)" srcset="images/faq-q3.png">
+            <img
+                loading="lazy"
+                decoding="async"
+                src="images/faq-q3.png"
+                alt="Professional chauffeur preparing vehicle"
+                width="272"
+                height="320"
+            />
+        </picture>
+
+       <picture class="cs-picture">
+            <source media="(max-width: 600px)" srcset="images/faq-q4.png">
+            <source media="(min-width: 601px)" srcset="images/faq-q4.png">
+            <img
+                loading="lazy"
+                decoding="async"
+                src="images/faq-q4.png"
+                alt="Executive airport transfer service"
+                width="272"
+                height="320"
+            />
+        </picture>
+       
+        <picture class="cs-picture">
+            <source media="(max-width: 600px)" srcset="images/faq-q5.png">
+            <source media="(min-width: 601px)" srcset="images/faq-q5.png">
+            <img
+                loading="lazy"
+                decoding="async"
+                src="images/faq-q5.png"
+                alt="Luxury black vehicle fleet"
+                width="272"
+                height="320"
+            />
+        </picture>
+    </div>
+  </section>
+
+  <!-- Link to your JS file -->
+  <script src="js/script.js"></script>
+
+</body>
+</html>
